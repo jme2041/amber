@@ -1,0 +1,20 @@
+{
+  "default-registry": {
+    "kind": "git",
+    "baseline": "b1b19307e2d2ec1eefbdb7ea069de7d4bcd31f01",
+    "repository": "https://github.com/microsoft/vcpkg",
+    "reference": "2025.12.12"
+  },
+  "registries": [
+    {
+      "kind": "git",
+      "repository": "https://github.com/jme2041/vcpkg-registry",
+      "reference": "main",
+      "baseline": "d7f56ffb9601421324da5a00683594c07c3a32b6",
+      "packages": [
+        "maggie",
+        "treasure"
+      ]
+    }
+  ]
+}
